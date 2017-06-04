@@ -1,4 +1,6 @@
-Endpoint: https://search-moviebot-squiezr3n3t55xzc3c46awndia.us-east-1.es.amazonaws.com/
+### Endpoint
+
+https://search-moviebot-squiezr3n3t55xzc3c46awndia.us-east-1.es.amazonaws.com/
 
 Currently I either need to set the IP address or add in the aws account id & user to the policy for access.
 
