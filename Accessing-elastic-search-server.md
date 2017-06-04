@@ -55,6 +55,6 @@ exports.handler = (event, context, callback) => {
 };
 ```
 
-You need to set your environment variable as
-ES_AWS_ACCESS_KEY_ID: *your_access_key_id*
+You need to set your environment variable as  
+ES_AWS_ACCESS_KEY_ID: *your_access_key_id*  
 ES_AWS_SECRET_ACCESS_KEY: *your_secret_access_key*
