@@ -9,6 +9,8 @@ aws dynamodb create-table \
 
 This will create a table with a requestId (string) as hash key and createdAt as the sort key (to delete older list)
 
+**To read/update dynamodb from lambda, you must assign dynamodbAccess policy to the lambda role**
+
 Here is the node js lambda code to insert
 ```
 var AWS = require("aws-sdk");
