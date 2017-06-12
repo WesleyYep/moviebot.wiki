@@ -12,12 +12,8 @@ Recommend chrome extension: https://chrome.google.com/webstore/detail/sense-beta
 
 ### For accessing in lambda function
 
-I need your aws account id and user. To find it.
-
-1. Go to IAM service
-2. Click on `User` on the left side menu
-3. Select the User that you have the access key id and access secret
-4. I need something like this `arn:aws:iam::644402692986:user/Wal`
+Just give me your lambda function role arn, looks something like this
+`arn:aws:sts::231755972326:assumed-role/lambda_basic_execution/moviebotFunction`
 
 Then in Lambda, the template code is 
 
@@ -26,7 +22,7 @@ var AWS = require('aws-sdk')
 
 var endpoint = new AWS.Endpoint('search-moviebot-squiezr3n3t55xzc3c46awndia.us-east-1.es.amazonaws.com')
 
-var creds = new AWS.EnvironmentCredentials('ES_AWS');
+var creds = new AWS.EnvironmentCredentials('AWS');
 
 
 exports.handler = (event, context, callback) => {
@@ -58,7 +54,3 @@ exports.handler = (event, context, callback) => {
     callback(null, 'Hello from Lambda');
 };
 ```
-
-You need to set your environment variable as  
-ES_AWS_ACCESS_KEY_ID: *your_access_key_id*  
-ES_AWS_SECRET_ACCESS_KEY: *your_secret_access_key*
