@@ -94,7 +94,7 @@
              "filter": {
                  "stopword_filter" : {
                      "type" : "stop",
-                     "stopwords": [ "and", "is", "the", "a", "are", "was", "will", "an", "to", "such", "as", "there", "then", "these"]
+                     "stopwords": [ "and", "is", "the", "a", "are", "was", "an", "to", "such", "as", "there", "then", "these"]
                  },
                  "phrase_token_filter" : {
                     "type" : "shingle",
